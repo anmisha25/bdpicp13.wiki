@@ -6,6 +6,8 @@ import the given data set into csv file and created data frame.
 ![](https://github.com/anmisha25/bdpicp13/blob/master/df%20creation.PNG)
 Then created vertices and edges from the imported data frames to create the graph.
 ![](https://github.com/anmisha25/bdpicp13/blob/master/vertices.PNG)
-
+![](https://github.com/anmisha25/bdpicp13/blob/master/edges.PNG)
+2)Triangle count on the created graph.
+![](https://github.com/anmisha25/bdpicp13/blob/master/triangle%20count.PNG)
 
 
