@@ -1,1 +1,6 @@
-In this ICP we have learnt about graph frames
+In this ICP we have learnt about graph frames like BFS,LPA,pagerank,triangle count and shortest paths.
+1)Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.
+## steps:
+import the given data set into csv file and created data frame.
+![](https://github.com/anmisha25/bdpicp13/blob/master/df%20creation.PNG)
+
