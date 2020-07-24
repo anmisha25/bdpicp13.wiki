@@ -9,6 +9,7 @@ Then created vertices and edges from the imported data frames to create the grap
 ![](https://github.com/anmisha25/bdpicp13/blob/master/edges.PNG)
 2)Triangle count on the created graph.
 ![](https://github.com/anmisha25/bdpicp13/blob/master/triangle%20count.PNG)
+
 3)Find Shortest Paths w.r.t. Landmarks
 
 Shortest path creation on the graph.
@@ -16,6 +17,24 @@ Shortest path creation on the graph.
 4)Apply Page Rank algorithm on the dataset.
 
 Page rank algorithm
+![](https://github.com/anmisha25/bdpicp13/blob/master/page%20rank%20algorithm.PNG)
+
+Save graphs generated to a file.
+
+Save graphs into file.
+
+![](https://github.com/anmisha25/bdpicp13/blob/master/saved%20edge.PNG)
+
+# bonus
+Label Propagation Algorithm
+![](https://github.com/anmisha25/bdpicp13/blob/master/label%20propogation.PNG)
+
+Apply BFS algorithm
+
+BFS algorithm
+
+
+
 
 
 
