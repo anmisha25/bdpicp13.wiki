@@ -9,5 +9,13 @@ Then created vertices and edges from the imported data frames to create the grap
 ![](https://github.com/anmisha25/bdpicp13/blob/master/edges.PNG)
 2)Triangle count on the created graph.
 ![](https://github.com/anmisha25/bdpicp13/blob/master/triangle%20count.PNG)
+3)Find Shortest Paths w.r.t. Landmarks
+
+Shortest path creation on the graph.
+![](https://github.com/anmisha25/bdpicp13/blob/master/shortest%20path.PNG)
+4)Apply Page Rank algorithm on the dataset.
+
+Page rank algorithm
+
 
 
