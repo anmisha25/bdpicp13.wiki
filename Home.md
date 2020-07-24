@@ -33,6 +33,7 @@ Apply BFS algorithm
 
 BFS algorithm
 
+![](https://github.com/anmisha25/bdpicp13/blob/master/bfs.PNG)
 
 
 
